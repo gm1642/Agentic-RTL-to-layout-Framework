@@ -52,7 +52,7 @@ All three simulations compare against the same expected answers from a C referen
 |---|---|---|
 | **Layer 2 – guarded agents** | Five Claude Code agents, permission rules, hooks, project knowledge file | Changes the design and flow; another agent verifies it |
 | **Layer 1 – self-checking flow** | Environment check, one-command Makefile, honest pass/fail, a summary script with 12 gates, stale-report detection, clock and SDF parameters | A machine can run the flow and know, reliably, whether it worked |
-| **Foundation – tool scripts** | Design Compiler and Innovus scripts, simulation targets, reference model and testbench, from Brent Brisbois's Sky130 guides | Which tool commands to run, and in which order |
+| **Foundation – tool scripts** | Design Compiler and Innovus scripts, simulation targets, reference model and testbench | Which tool commands to run, and in which order |
 
 ## The 12 gates
 
